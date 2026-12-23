@@ -1,0 +1,7 @@
+*.keystore
+*.apk
+*.idsig
+build/
+private/
+seed.json
+!release/*.apk

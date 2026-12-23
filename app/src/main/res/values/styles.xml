@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground">#FBF6EE</color>
+    <color name="maroon">#7A1E33</color>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/maroon</item>
+        <item name="android:colorPrimaryDark">@color/maroon</item>
+        <item name="android:colorAccent">@color/maroon</item>
+        <item name="android:windowBackground">@color/ground</item>
+    </style>
+</resources>
